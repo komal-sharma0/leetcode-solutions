@@ -1,2 +1,10 @@
-# leetcode-solutions
-My Leetcode solutions in Python with explanations and complexity notes
+# LeetCode Solutions
+
+Solving problems in Python while learning data structures and algorithms.
+For each problem I note the approach, time complexity and space complexity.
+
+## Progress
+
+| # | Problem | Pattern | Difficulty |
+|---|---------|---------|------------|
+| 1 | Two Sum | Hash map | Easy |
