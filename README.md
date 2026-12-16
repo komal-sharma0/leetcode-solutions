@@ -8,3 +8,4 @@ For each problem I note the approach, time complexity and space complexity.
 | # | Problem | Pattern | Difficulty |
 |---|---------|---------|------------|
 | 1 | Two Sum | Hash map | Easy |
+| 2 | Contains Duplicate | Hash set | Easy |
