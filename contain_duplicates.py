@@ -1,7 +1,7 @@
 # Contains Duplicate (LeetCode 217)
 
 # Approach 1: Loop with a set
-# Time: O(n), Space: O(n)
+# Time: O(n) 20ms, Space: O(n) 33.25MB
 # Idea: if a number is already in the set, it is a duplicate. Stops at the first repeat.
 class Solution:
     def containsDuplicate(self, nums:list[int])->bool:
@@ -13,7 +13,7 @@ class Solution:
         return False
 
 # Approach 2: Compare set length with list length
-# Time: O(n), Space: O(n)
+# Time: O(n) 13ms, Space: O(n) 33.04MB
 # Idea: a set removes repeats, so a shorter set means the list had a duplicate.
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
